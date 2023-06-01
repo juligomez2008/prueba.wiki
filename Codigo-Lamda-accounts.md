@@ -109,7 +109,7 @@ Este código en Python parece ser parte de un controlador para realizar operacio
 * * Calcula las cuentas eliminadas llamando al método calcular_dif_dic() de self._utils.
 * * Si hay cuentas eliminadas, llama al método actualizar_cuentas_eliminadas() con la lista de cuentas eliminadas.
 * * Si no hay cuentas eliminadas, imprime un mensaje.
-* Calcula las cuentas existentes llamando al método calcular_interseccion() de self._utils.
+* * Calcula las cuentas existentes llamando al método calcular_interseccion() de self._utils.
 * * Llama al método actualizar_estado_cuentas() con la lista de cuentas existentes.
 * *  Calcula las cuentas nuevas llamando al método calcular_dif_dic() de self._utils.
 * * Si hay cuentas nuevas, llama al método crear_nuevas_cuentas() con la lista de cuentas nuevas.
